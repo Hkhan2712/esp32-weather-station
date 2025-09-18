@@ -31,7 +31,7 @@ The project can:
 
 ### 2. Clone the repository
 ```bash
-git clone git@github.com:your-username/esp32-weather-station.git
+git clone https://github.com/Hkhan2712/esp32-weather-station.git
 cd esp32-weather-station
 ```
 
