@@ -69,19 +69,27 @@ There are 2 ways to run it:
 ## 📂 Project Structure
 ```
 WeatherStation/
-│── src/                 # Main source code
-│── include/             # Header files
-│── lib/                 # Custom libraries
-│── test/                # Unit tests
-│── platformio.ini       # PlatformIO configuration
-│── diagram.json         # Wokwi simulation circuit
-│── README.md            # Project documentation
+├── diagram.json
+├── include
+│   ├── dht.hpp
+│   ├── ldr.hpp
+│   ├── README
+│   └── ssd1306.hpp
+├── lib
+│   └── README
+├── LICENSE
+├── platformio.ini
+├── README.md
+├── src
+│   └── main.cpp
+├── test
+│   └── README
+└── wokwi.toml
 ```
-
 ---
 
 ## 📸 Demo
-(Add screenshots of Wokwi simulation or real hardware here)
+![Alt text](https://res.cloudinary.com/dv9btzxtp/image/upload/v1758164266/Screenshot_from_2025-09-18_09-55-58_pncus6.png "esp32-weather-station")
 
 ---
 
